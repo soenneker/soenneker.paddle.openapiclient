@@ -2,7 +2,7 @@
   "descriptionHash": "1F71D89DDBF6EFAF92D84F3133FCDEAE75F07E6F23624C880BA0B54C5D856882E7AA4F0DB5D4CC2880AE634BA9B8026184B6E0D0BAAB191447ACD97CFB536AD6",
   "descriptionLocation": "../../fixed.json",
   "lockFileVersion": "1.0.0",
-  "kiotaVersion": "1.39.0",
+  "kiotaVersion": "1.40.0",
   "clientClassName": "PaddleOpenApiClient",
   "typeAccessModifier": "Public",
   "clientNamespaceName": "Soenneker.Paddle.OpenApiClient",
